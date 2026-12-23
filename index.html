@@ -9,6 +9,8 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:site_name" content="Vetiko">
 <meta property="og:title" content="Vetiko · Book your haircut in Kochi">
 <meta property="og:description" content="Book your barber in seconds. Walk in, sit down, no waiting. Coming soon to Kochi.">
@@ -120,7 +122,7 @@ h2{font:700 clamp(38px,5.4vw,68px)/1.04 var(--f);letter-spacing:-.045em;max-widt
    <div class="row">Service <span>Haircut</span></div><div class="row">Barber <span>Arjun</span></div><div class="row" style="border:0">Chair ready <span style="color:var(--mint)">3:00 pm</span></div></div>
   <div class="tap" id="tap"></div></div><div class="isl"></div></div>
 </div>
-<p class="note">Sneak peek. Salons, prices and screens are samples, and the app may change before launch.</p>
+<p class="note">Sneak peek. Salons and screens are samples, and the app may change before launch.</p>
 </div></section>
 
 <style>
@@ -254,24 +256,6 @@ footer{max-width:1200px;margin:90px auto 0;padding:40px 24px 60px;border-top:1px
 <h2 data-r data-words>Be one of the first <span class="g">in Kochi.</span></h2>
 <p class="sub" data-r>Customers get early access the day we launch. Salons join in five minutes.</p>
 <div class="cta2" data-r><a class="btn mg" href="mailto:vetiko.in@gmail.com?subject=Early%20access%20to%20Vetiko&amp;body=Hi%20Vetiko%20team%2C%0A%0APlease%20add%20me%20to%20the%20early%20access%20list.%0A%0AName%3A%20%0APhone%20/%20WhatsApp%3A%20%0AArea%20in%20Kochi%3A%20%0A%0AThanks%21">Get early access</a><a class="btn gh mg" href="mailto:vetiko.in@gmail.com?subject=List%20my%20salon%20on%20Vetiko&amp;body=Hi%20Vetiko%20team%2C%0A%0AI%27d%20like%20to%20list%20my%20salon%20on%20Vetiko.%0A%0ASalon%20name%3A%20%0AOwner%20name%3A%20%0APhone%20/%20WhatsApp%3A%20%0AArea%20in%20Kochi%3A%20%0ANumber%20of%20barbers%3A%20%0AInstagram%20or%20Google%20Maps%20link%3A%20%0A%0AThanks%21">List your salon</a></div></div></div></section>
-<style>
-#fm{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,.6);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
-#fm.on{display:flex;animation:fi .3s}@keyframes fi{from{opacity:0}}
-#fm .pn{position:relative;width:min(100%,520px);max-height:92vh;overflow:auto;background:#111113;border:1px solid var(--line);border-radius:32px;padding:38px 32px 30px;animation:pu .45s cubic-bezier(.2,.8,.2,1)}
-@keyframes pu{from{transform:translateY(30px) scale(.97);opacity:0}}
-#fm h3{font:700 32px/1.1 var(--f);letter-spacing:-.04em}#fm .ds{color:var(--mute);margin:8px 0 24px;font-size:16px}
-#fm label{display:block;font:600 14px var(--f);color:#c7c7cc;margin:14px 0 6px}#fm label small{color:#5f5f66;font-weight:500}
-#fm input,#fm select,#fm textarea{width:100%;height:50px;border-radius:14px;border:1px solid rgba(255,255,255,.12);background:#1C1C1E;color:var(--ink);font:500 16px var(--f);padding:0 16px;outline:none;transition:border-color .2s}
-#fm textarea{height:90px;padding:12px 16px;resize:vertical}
-#fm input:focus,#fm select:focus,#fm textarea:focus{border-color:var(--sky)}
-#fm .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-#fm .btn{width:100%;justify-content:center;margin-top:24px}#fm .btn[disabled]{opacity:.6;cursor:wait}
-#fm .x{position:absolute;right:16px;top:16px;width:40px;height:40px;border-radius:50%;border:0;background:#1C1C1E;color:var(--mute);font-size:22px;cursor:pointer}
-#fm .er{color:#FF453A;font-size:14px;margin-top:12px;min-height:1em}
-#fm .done{text-align:center;padding:30px 0 10px}#fm .done .ok{margin:0 auto 18px}#fm .done .ok svg{animation:draw .8s .1s forwards}
-@media(max-width:500px){#fm .two{grid-template-columns:1fr}#fm .pn{padding:34px 20px 24px}}
-</style>
-<div id="fm" role="dialog" aria-modal="true" aria-labelledby="fmt"><div class="pn"><button class="x" type="button" aria-label="Close">×</button><div id="fmb"></div></div></div>
 <footer><img id="lg2" alt="Vetiko" style="height:20px;filter:invert(1);opacity:.75"><span>Barber booking, reimagined · Made in Kochi · <a href="mailto:vetiko.in@gmail.com" style="text-decoration:underline">vetiko.in@gmail.com</a></span></footer>
 
 <script>
@@ -325,39 +309,6 @@ const SV=[['Haircut','30 min','',SC],['Beard trim','15 min','','<path d="M5 8c0 
  ['Hair colour','60 min','','<path d="M19 3 9 13M7 15a3 3 0 1 0 2 2"/><path d="M15 3h4v4"/>'],['Facial','45 min','','<circle cx="12" cy="12" r="9"/><path d="M9 10h.01M15 10h.01M9 15c1.5 1.5 4.5 1.5 6 0"/>']];
 $('sv').innerHTML=SV.map((s,i)=>`<div class="si" data-r style="transition-delay:${(i%4)*.08}s"><svg viewBox="0 0 24 24">${s[3]}</svg><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
 document.querySelectorAll('#sv [data-r]').forEach(e=>io.observe(e));
-
-const EMAIL='vetiko.in@gmail.com';
-const AREAS2=['Kakkanad','Edappally','Kaloor','Vyttila','Palarivattom','Panampilly Nagar','Fort Kochi','Aluva','Thrippunithura','Other'];
-const opts=AREAS2.map(a=>`<option>${a}</option>`).join('');
-const FORMS={
- salon:{t:'List your salon',d:'Tell us about your shop. Our team will call you to get you set up.',s:'New salon listing request · Vetiko',f:`
-  <label for="f1">Salon name</label><input id="f1" name="Salon name" required autocomplete="organization">
-  <div class="two"><div><label for="f2">Your name</label><input id="f2" name="Owner name" required autocomplete="name"></div>
-  <div><label for="f3">Phone / WhatsApp</label><input id="f3" name="Phone" type="tel" required autocomplete="tel" inputmode="tel" pattern="[0-9 +()-]{8,}"></div></div>
-  <div class="two"><div><label for="f4">Area</label><select id="f4" name="Area" required><option value="">Choose</option>${opts}</select></div>
-  <div><label for="f5">Number of barbers</label><select id="f5" name="Barbers" required><option value="">Choose</option><option>1</option><option>2–3</option><option>4–6</option><option>7+</option></select></div></div>
-  <label for="f6">Email <small>(optional)</small></label><input id="f6" name="Email" type="email" autocomplete="email">
-  <label for="f7">Instagram or Google Maps link <small>(optional)</small></label><input id="f7" name="Link">`,b:'Send request',ok:'Thanks! We\'ve got your salon details. The Vetiko team will call you soon.'},
- customer:{t:'Get early access',d:'Be first to book when Vetiko opens in Kochi.',s:'New early access sign-up · Vetiko',f:`
-  <label for="g1">Your name</label><input id="g1" name="Name" required autocomplete="name">
-  <label for="g2">Phone / WhatsApp</label><input id="g2" name="Phone" type="tel" required autocomplete="tel" inputmode="tel" pattern="[0-9 +()-]{8,}">
-  <label for="g3">Email <small>(optional)</small></label><input id="g3" name="Email" type="email" autocomplete="email">
-  <label for="g4">Your area</label><select id="g4" name="Area" required><option value="">Choose</option>${opts}</select>`,b:'Get early access',ok:'You\'re on the list! We\'ll message you the day Vetiko launches.'}};
-const fm=$('fm'),fmb=$('fmb');let last=null;
-const openF=k=>{const c=FORMS[k];last=document.activeElement;
- fmb.innerHTML=`<h3 id="fmt">${c.t}</h3><p class="ds">${c.d}</p><form novalidate>${c.f}<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off"><button class="btn" type="submit">${c.b}</button><p class="er" role="alert"></p></form>`;
- fm.classList.add('on');document.body.style.overflow='hidden';setTimeout(()=>fmb.querySelector('input,select').focus(),50);
- const f=fmb.querySelector('form');f.addEventListener('submit',async ev=>{ev.preventDefault();const er=f.querySelector('.er');
-  if(!f.checkValidity()){er.textContent='Please fill in the required fields.';f.reportValidity();return}
-  const bt=f.querySelector('button');bt.disabled=true;bt.textContent='Sending…';er.textContent='';
-  const data=Object.fromEntries(new FormData(f));data._subject=c.s;data._template='table';data['Form']=c.t;
-  try{const res=await fetch('https://formsubmit.co/ajax/'+EMAIL,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
-   const j=await res.json().catch(()=>({}));if(!res.ok||j.success==='false'||j.success===false)throw 0;
-   fmb.innerHTML=`<div class="done"><div class="ok"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div><h3>Done</h3><p class="ds">${c.ok}</p><button class="btn" type="button" id="fmc">Close</button></div>`;$('fmc').onclick=closeF;
-  }catch(e){bt.disabled=false;bt.textContent=c.b;er.innerHTML='Couldn\'t send right now. Please try again, or email <a href="mailto:'+EMAIL+'" style="text-decoration:underline">'+EMAIL+'</a>.'}})};
-const closeF=()=>{fm.classList.remove('on');document.body.style.overflow='';if(location.hash==='#list-salon'||location.hash==='#early')history.replaceState(null,'',location.pathname);last&&last.focus()};
-document.querySelectorAll('[data-form]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();openF(a.dataset.form)}));
-fm.querySelector('.x').onclick=closeF;fm.addEventListener('click',e=>{if(e.target===fm)closeF()});addEventListener('keydown',e=>{if(e.key==='Escape'&&fm.classList.contains('on'))closeF()});
 
 const ST=[['Find','See barbers near you who are free right now.','<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/>','Who\'s free near you'],
  ['Book','Pick a service, a barber and a time.','<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/>','Your slot, held'],

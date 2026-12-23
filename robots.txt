@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vettiko.online/sitemap.xml
