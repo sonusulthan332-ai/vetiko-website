@@ -18,4 +18,4 @@ jobs:
           dig +short vettiko.online A; dig +short vettiko.online AAAA; dig +short www.vettiko.online; dig +short vettiko.online CAA
       - name: Send the pages to IndexNow (Bing, Yandex and others)
         run: |
-          curl -sS -w "\nstatus %{http_code}\n" -X POST https://api.indexnow.org/indexnow -H "Content-Type: application/json; charset=utf-8" -d '{"host":"vettiko.online","key":"7c1f0b9e4d2a4e6f8b3c5a7d9e1f2a34","keyLocation":"https://vettiko.online/7c1f0b9e4d2a4e6f8b3c5a7d9e1f2a34.txt","urlList":["https://vettiko.online/","https://vettiko.online/about/","https://vettiko.online/for-salons/"]}'
+          curl -sS -w "\nstatus %{http_code}\n" -X POST https://api.indexnow.org/indexnow -H "Content-Type: application/json; charset=utf-8" -d '{"host":"vettiko.online","key":"7c1f0b9e4d2a4e6f8b3c5a7d9e1f2a34","keyLocation":"http://vettiko.online/7c1f0b9e4d2a4e6f8b3c5a7d9e1f2a34.txt","urlList":["http://vettiko.online/","http://vettiko.online/about/","http://vettiko.online/for-salons/"]}'
