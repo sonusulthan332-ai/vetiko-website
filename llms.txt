@@ -1,0 +1,38 @@
+# Vettiko
+
+> Vettiko is a haircut and barber booking app for Kochi, Kerala. See which barber is free near you, book a slot in seconds and skip the wait. Coming soon.
+
+Vettiko (also spelled Vetiko) comes from the Malayalam for "cut it". Tagline: "Your haircut. Your time." It is launching first in Kochi, Kerala, India, on iPhone and Android. Contact: vetiko.in@gmail.com
+
+## Pages
+
+- [Home](https://vettiko.online/): what Vettiko does and how booking works
+- [About Vettiko](https://vettiko.online/about/): the name, the idea and the launch city
+- [For salons](https://vettiko.online/for-salons/): how barbershops and salons can join
+
+## Questions
+
+### What is Vettiko?
+Vettiko is a haircut and barber booking app for Kochi, Kerala. It shows barbershops and salons near you, which barbers are free, and lets you book a time so your chair is ready when you arrive.
+
+### What does the name Vettiko mean?
+It comes from Malayalam. "Vettiko" means "cut it", as people say when they go for a haircut. You may also see it spelled Vetiko.
+
+### How do I book a haircut in Kochi without waiting?
+Open Vettiko, pick a barber near you, choose a service and a free time, and show your four-digit check-in code when you arrive.
+
+### Which services can I book?
+Haircuts, beard trims, clean shaves, kids haircuts, hair spa, hair colour and facials. Each salon chooses the services it offers.
+
+### When does Vettiko launch?
+Vettiko is coming soon. We are launching in Kochi first, starting with a small group of salons. Early access users hear first.
+
+### What if I am running late or need to change?
+You can reschedule or cancel from the app, and chat with the salon without sharing numbers.
+
+### I own a salon. How do I join Vettiko?
+Tap "List your salon" and send us your shop details. You need a smartphone to add your barbers, services and hours.
+
+### We already use a CRM. Will it work?
+Vettiko can be connected to your system, so bookings go in and your outlets and services come back without typing twice.
+
