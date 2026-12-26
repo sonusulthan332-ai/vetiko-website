@@ -9,11 +9,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Wait for the site to update
-        run: sleep 150
+        run: sleep 60
       - name: Check the site
         run: |
-          curl -sI https://vettiko.online/ | head -12
-          curl -s -o /dev/null -w "key %{http_code}\n" https://vettiko.online/7c1f0b9e4d2a4e6f8b3c5a7d9e1f2a34.txt
+          curl -s -o /dev/null -w "http %{http_code}\n" http://vettiko.online/ || true
+          curl -s -o /dev/null -w "https %{http_code}\n" https://vettiko.online/ || true
+          echo | openssl s_client -connect vettiko.online:443 -servername vettiko.online 2>/dev/null | openssl x509 -noout -subject -enddate -ext subjectAltName || true
+          dig +short vettiko.online A; dig +short vettiko.online AAAA; dig +short www.vettiko.online; dig +short vettiko.online CAA
       - name: Send the pages to IndexNow (Bing, Yandex and others)
         run: |
           curl -sS -w "\nstatus %{http_code}\n" -X POST https://api.indexnow.org/indexnow -H "Content-Type: application/json; charset=utf-8" -d '{"host":"vettiko.online","key":"7c1f0b9e4d2a4e6f8b3c5a7d9e1f2a34","keyLocation":"https://vettiko.online/7c1f0b9e4d2a4e6f8b3c5a7d9e1f2a34.txt","urlList":["https://vettiko.online/","https://vettiko.online/about/","https://vettiko.online/for-salons/"]}'
