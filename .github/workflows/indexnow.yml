@@ -1,0 +1,19 @@
+name: Tell search engines
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions: {}
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wait for the site to update
+        run: sleep 150
+      - name: Check the site
+        run: |
+          curl -sI https://vettiko.online/ | head -12
+          curl -s -o /dev/null -w "key %{http_code}\n" https://vettiko.online/7c1f0b9e4d2a4e6f8b3c5a7d9e1f2a34.txt
+      - name: Send the pages to IndexNow (Bing, Yandex and others)
+        run: |
+          curl -sS -w "\nstatus %{http_code}\n" -X POST https://api.indexnow.org/indexnow -H "Content-Type: application/json; charset=utf-8" -d '{"host":"vettiko.online","key":"7c1f0b9e4d2a4e6f8b3c5a7d9e1f2a34","keyLocation":"https://vettiko.online/7c1f0b9e4d2a4e6f8b3c5a7d9e1f2a34.txt","urlList":["https://vettiko.online/","https://vettiko.online/about/","https://vettiko.online/for-salons/"]}'
